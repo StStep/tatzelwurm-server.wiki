@@ -8,3 +8,4 @@ This section is mostly conjecture at this point.
 The server has the following components:
 
 * Simulator Component - This performs the simulation of turn input and the current state to produce the end-of-turn state and turn resolution.
+* Configuration Component - Allows for varied configurations to define rules, narrative settings, factions, and units
