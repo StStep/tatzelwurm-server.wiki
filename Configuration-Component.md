@@ -4,6 +4,6 @@ Want people to write and balance their own narrative settings
 
 Look into allowing game mechanics to be configured:
 
-* turn of fog-o-war or logistics.
+* turn off fog-o-war or logistics.
 * determine stats being used and calculations
 * what abilities or descriptions exist
