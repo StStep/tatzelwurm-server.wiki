@@ -49,7 +49,7 @@ Spacing
 
 Direction
 
-Unit without unified direction can't march, only reposition.
+Unit without unified direction can't march, only re-position.
 
 #### Logistics (extra)
 
@@ -97,7 +97,7 @@ Stats:
 Wounding:
 
 * Impacts performance
-* Allow for impossible to kill matchups
+* Allow for impossible to kill match-ups
 
 Ranged Attacks
 
@@ -114,3 +114,22 @@ Equipment Ideas
   * bow, medium range and accuracy, fast fire rate
   * gun, bad range and accuracy, slow but armor piercing
 * Ultimately determined by narrative
+
+Targeting Ideas
+
+* Individuals target either location, unit or individual
+  * Individuals within unit performs secondary targeting derived from unit target
+  * Individuals can only target other individuals if within certain accuracy and range
+  * If not individual targeting, than using form of AoE
+  * Could center AoE on individual if targeting allows?
+* Zones (Could be too far into simulation land here)
+  * Weak, Vulnerable, and resistant zones on individuals
+  * Tagged: Mobility, Manipulation, Awareness, Critical
+  * Coverage?
+  * Height?
+  * Depends on stance and bearing
+  * Armor per zone
+* Deflection v Absorption IRT armor
+  * Deflected attack low chance of doing anything bad
+  * Weapons with piercing to bludgeoning ratio?
+  * If goes through armor, piercing counts more otherwise less
