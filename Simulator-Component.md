@@ -117,11 +117,29 @@ Equipment Ideas
 
 Targeting Ideas
 
-* Individuals target either location, unit or individual
+* Individuals target either location, unit, individual, or individual's zone
   * Individuals within unit performs secondary targeting derived from unit target
-  * Individuals can only target other individuals if within certain accuracy and range
-  * If not individual targeting, than using form of AoE
+  * Individuals can only target other individuals and their zones if within certain accuracy and ranges
+  * If not individual targeting, than using form of AoE; probability distribution?
   * Could center AoE on individual if targeting allows?
+* If targeting individual, then probability
+  * Zone choice depends upon training and weapon? (i.e., 20% Head 60% Body, not going to target legs with spear)
+  * Examples:
+    * Arrow targeting individual
+    * Arrow targeting head
+    * Sword to face
+* AoE Targeting:
+  * discrete vs continuous, arrows vs flames; hits zones
+  * Avoidable vs unavoidable, swipe vs cannon; can be dodged
+  * Sequential vs simultaneous, cannon vs explosion; requires successes to keep going
+  * Examples:
+    * Explosion
+    * Volley of arrows
+    * Flamethrower
+    * Cannon
+    * Giant overhead chop with tree trunk
+    * Giant swipe with tree trunk
+    * Great axe spin
 * Zones (Could be too far into simulation land here)
   * Tagged: Mobility, Manipulation, Awareness, Vulnerable, Critical
   * Surface area and coverage?
