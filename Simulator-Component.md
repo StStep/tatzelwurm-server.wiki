@@ -123,13 +123,20 @@ Targeting Ideas
   * If not individual targeting, than using form of AoE
   * Could center AoE on individual if targeting allows?
 * Zones (Could be too far into simulation land here)
-  * Weak, Vulnerable, and resistant zones on individuals
-  * Tagged: Mobility, Manipulation, Awareness, Critical
-  * Coverage?
-  * Height?
-  * Depends on stance and bearing
+  * Tagged: Mobility, Manipulation, Awareness, Vulnerable, Critical
+  * Surface area and coverage?
+  * Height ranges?
+  * Depends on stance and bearing AKA aspect, could interpolate between cardinal aspects
   * Armor per zone
+  * Shields can cover certain zones in certain stances (i.e., on back, held above head, in front)
+  * Parry could cover certain zones
 * Deflection v Absorption IRT armor
   * Deflected attack low chance of doing anything bad
+  * Parry and curved armor adds deflection
+  * absorption, taking hit directly, reduces affects of attack 
+    * Blunt absorption == padding
+    * Piercing absorption == plating
   * Weapons with piercing to bludgeoning ratio?
-  * If goes through armor, piercing counts more otherwise less
+  * Armor with padding to plating ratio?
+  * If it goes through plating, piercing counts more otherwise less
+  * Bludgeoning always counts the same
