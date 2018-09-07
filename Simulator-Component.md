@@ -117,30 +117,29 @@ Equipment Ideas
 
 Targeting Ideas
 
-* Individuals target either location, unit, individual, or individual's zone
+* Individuals target either world-coordinates, unit, individual, or an individual's zone
   * Individuals within unit performs secondary targeting derived from unit target
   * Individuals can only target other individuals and their zones if within certain accuracy and ranges
-  * If not individual targeting, than using form of AoE; probability distribution?
-  * Could center AoE on individual if targeting allows?
+  * If not individual targeting, than using path or probabilistic attack
+  * Can center area attack on individual if targeting allows
 * If targeting individual, then probability
   * Zone choice depends upon training and weapon? (i.e., 20% Head 60% Body, not going to target legs with spear)
   * Examples:
     * Arrow targeting individual
     * Arrow targeting head
     * Sword to face
-* AoE Targeting:
-  * discrete vs continuous, arrows vs flames; hits zones
-  * Avoidable vs unavoidable, swipe vs cannon; can be dodged
-  * Sequential vs simultaneous, cannon vs explosion; requires successes to keep going
-  * Examples:
-    * Explosion
-    * Volley of arrows
-    * Flamethrower
-    * Cannon
-    * Giant overhead chop with tree trunk
-    * Giant swipe with tree trunk
-    * Great axe spin
-* Zones (Could be too far into simulation land here)
+* Path can be chosen through distribution, but path itself is deterministic
+* Path Attacks:
+  * Follow deterministic path, shapes are populated on it for each time point if finite speed
+  * Path can be a single point, making a point attack
+  * Can still have procession of shapes at point?
+  * Speed can be infinite, creating a single shape along path
+  * Shapes can have no area, essentially attack what path intercepts
+  * Ability to avoid or block depends upon speed of attack and available telegraphing
+  * All zones covered are hit by attack
+  * Procession can conditionally end
+  * Can have origin, AKA source direction, can only block if origin exists
+* Zones (Could be too far into simulation land here):
   * Tagged: Mobility, Manipulation, Awareness, Vulnerable, Critical
   * Surface area and coverage?
   * Height ranges?
@@ -148,7 +147,7 @@ Targeting Ideas
   * Armor per zone
   * Shields can cover certain zones in certain stances (i.e., on back, held above head, in front)
   * Parry could cover certain zones
-* Deflection v Absorption IRT armor
+* Deflection v Absorption IRT defense
   * Deflected attack low chance of doing anything bad
   * Parry and curved armor adds deflection
   * absorption, taking hit directly, reduces affects of attack 
